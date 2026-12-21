@@ -1,77 +1,69 @@
 {
-  "generated_ts": 1797726263,
+  "generated_ts": 1797814408,
   "days": 2,
-  "count": 86,
+  "count": 80,
   "items": [
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 1908,
-      "summary": ""
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 1616,
-      "summary": ""
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 1065,
-      "summary": ""
-    },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 979,
+      "ts": 1797814408,
+      "score": 1826,
       "summary": ""
     },
     {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 356,
+      "ts": 1797814408,
+      "score": 1379,
       "summary": ""
     },
     {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 302,
+      "ts": 1797814408,
+      "score": 670,
+      "summary": ""
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 540,
+      "summary": ""
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 408,
+      "summary": ""
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 406,
+      "summary": ""
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 359,
       "summary": ""
     },
     {
       "title": "google/GNM",
       "url": "https://github.com/google/GNM",
       "source": "GitHub",
-      "ts": 1797726263,
-      "score": 300,
-      "summary": ""
-    },
-    {
-      "title": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "source": "GitHub",
-      "ts": 1797726263,
-      "score": 300,
-      "summary": ""
-    },
-    {
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
@@ -79,39 +71,31 @@
       "title": "HiveForensics-AI/knolo-core",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
+      "title": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
       "source": "GitHub",
-      "ts": 1797726263,
-      "score": 300,
-      "summary": ""
-    },
-    {
-      "title": "NVIDIA/physicsnemo",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
@@ -119,23 +103,39 @@
       "title": "antirez/ds4",
       "url": "https://github.com/antirez/ds4",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "seemoo-lab/openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
+      "score": 300,
+      "summary": ""
+    },
+    {
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "source": "GitHub",
+      "ts": 1797814408,
+      "score": 300,
+      "summary": ""
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub",
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
@@ -143,417 +143,313 @@
       "title": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "title": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
       "source": "GitHub",
-      "ts": 1797726263,
+      "ts": 1797814408,
       "score": 300,
       "summary": ""
     },
     {
-      "title": "Don't Pay Claude API Rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 260,
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "GitHub",
+      "ts": 1797814408,
+      "score": 300,
       "summary": ""
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 236,
+      "ts": 1797814408,
+      "score": 246,
       "summary": ""
     },
     {
-      "title": "polystatus.dev",
-      "url": "https://www.producthunt.com/products/polylane",
-      "source": "ProductHunt",
-      "ts": 1797726180,
-      "score": 200,
-      "summary": "A free status page for your site in seconds Discussion | Link"
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 220,
+      "summary": ""
     },
     {
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "source": "ProductHunt",
-      "ts": 1797726176,
-      "score": 200,
-      "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link"
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "source": "HN",
+      "ts": 1797814408,
+      "score": 210,
+      "summary": ""
     },
     {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "title": "Fish Audio Realtime1-Mini",
+      "url": "https://www.producthunt.com/products/fish-speech",
       "source": "ProductHunt",
-      "ts": 1797721178,
+      "ts": 1797813452,
       "score": 200,
-      "summary": "The coding agent that switches models mid-task Discussion | Link"
+      "summary": "Open-weight full-duplex voice agent with 77 ms latency Discussion | Link"
+    },
+    {
+      "title": "Helmo",
+      "url": "https://www.producthunt.com/products/helmo",
+      "source": "ProductHunt",
+      "ts": 1797810701,
+      "score": 200,
+      "summary": "Your coding agents, in the MacBook notch Discussion | Link"
+    },
+    {
+      "title": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
+      "source": "ProductHunt",
+      "ts": 1797813456,
+      "score": 200,
+      "summary": "Click a Finder window and your save dialog jumps there Discussion | Link"
+    },
+    {
+      "title": "Perch",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "source": "ProductHunt",
+      "ts": 1797813457,
+      "score": 200,
+      "summary": "Your AI coding agents, in the Mac notch Discussion | Link"
+    },
+    {
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "source": "ProductHunt",
+      "ts": 1797814101,
+      "score": 200,
+      "summary": "Your Mac's notch, for coding agents and everyday tools Discussion | Link"
+    },
+    {
+      "title": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "source": "ProductHunt",
+      "ts": 1797814172,
+      "score": 200,
+      "summary": "Talk to satellites. Track what’s really happening on Earth. Discussion | Link"
+    },
+    {
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "ProductHunt",
+      "ts": 1797807479,
+      "score": 200,
+      "summary": "A personal assistant that runs the AI on your own PC Discussion | Link"
+    },
+    {
+      "title": "Codetik",
+      "url": "https://www.producthunt.com/products/codetik",
+      "source": "ProductHunt",
+      "ts": 1797807951,
+      "score": 200,
+      "summary": "Small apps for big ideas Discussion | Link"
+    },
+    {
+      "title": "Morgen MCP",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source": "ProductHunt",
+      "ts": 1797814293,
+      "score": 200,
+      "summary": "Plan your day by asking Claude or ChatGPT Discussion | Link"
+    },
+    {
+      "title": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "source": "ProductHunt",
+      "ts": 1797810188,
+      "score": 200,
+      "summary": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link"
+    },
+    {
+      "title": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "source": "ProductHunt",
+      "ts": 1797814149,
+      "score": 200,
+      "summary": "Open-source compliance database for AI agents Discussion | Link"
+    },
+    {
+      "title": "Boop Diary",
+      "url": "https://www.producthunt.com/products/boop-diary",
+      "source": "ProductHunt",
+      "ts": 1797814380,
+      "score": 200,
+      "summary": "A doodle diary that draws your days for you Discussion | Link"
+    },
+    {
+      "title": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
+      "source": "ProductHunt",
+      "ts": 1797813460,
+      "score": 200,
+      "summary": "Open-source Next.js runtime for Cloudflare Workers Discussion | Link"
+    },
+    {
+      "title": "Circul",
+      "url": "https://www.producthunt.com/products/circul",
+      "source": "ProductHunt",
+      "ts": 1797811783,
+      "score": 200,
+      "summary": "Garbage collection days for 1,600+ cities in Japan Discussion | Link"
+    },
+    {
+      "title": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "source": "ProductHunt",
+      "ts": 1797807308,
+      "score": 200,
+      "summary": "Keep your Mac awake when you need it Discussion | Link"
+    },
+    {
+      "title": "Rocky",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "source": "ProductHunt",
+      "ts": 1797814242,
+      "score": 200,
+      "summary": "AI Code Review With Your Own Models & Cloud Discussion | Link"
+    },
+    {
+      "title": "Rebound Mixtape",
+      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "source": "ProductHunt",
+      "ts": 1797813454,
+      "score": 200,
+      "summary": "Make a mixtape for someone, or for the whole world Discussion | Link"
     },
     {
       "title": "DeepSeek-V4.1-Flash-1214",
       "url": "https://www.producthunt.com/products/deepseek",
       "source": "ProductHunt",
-      "ts": 1797725192,
+      "ts": 1797796357,
       "score": 200,
       "summary": "Open-weight 1M-context model with parallel tool execution Discussion | Link"
-    },
-    {
-      "title": "Wring 2.0",
-      "url": "https://www.producthunt.com/products/wring",
-      "source": "ProductHunt",
-      "ts": 1797724179,
-      "score": 200,
-      "summary": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link"
-    },
-    {
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
-      "source": "ProductHunt",
-      "ts": 1797726033,
-      "score": 200,
-      "summary": "Each GTM task as an AI tool Discussion | Link"
-    },
-    {
-      "title": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
-      "source": "ProductHunt",
-      "ts": 1797722097,
-      "score": 200,
-      "summary": "Self-hosted document parsing that cuts LLM tokens by 40% Discussion | Link"
-    },
-    {
-      "title": "NeedleVox",
-      "url": "https://www.producthunt.com/products/needlevox",
-      "source": "ProductHunt",
-      "ts": 1797722859,
-      "score": 200,
-      "summary": "4 MB offline Mac voice input for Vibe Coding Discussion | Link"
-    },
-    {
-      "title": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "source": "ProductHunt",
-      "ts": 1797725797,
-      "score": 200,
-      "summary": "Meta's real-time voice model with 200+ preset voices Discussion | Link"
-    },
-    {
-      "title": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
-      "source": "ProductHunt",
-      "ts": 1797726045,
-      "score": 200,
-      "summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link"
     },
     {
       "title": "Ginnel",
       "url": "https://www.producthunt.com/products/ginnel",
       "source": "ProductHunt",
-      "ts": 1797723522,
+      "ts": 1797776259,
       "score": 200,
       "summary": "A taskbar, Start menu and PC keys for your Mac Discussion | Link"
     },
     {
-      "title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
       "source": "ProductHunt",
-      "ts": 1797724054,
+      "ts": 1797753022,
       "score": 200,
-      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link"
+      "summary": "Self-hosted document parsing that cuts LLM tokens by 40% Discussion | Link"
     },
     {
-      "title": "ElevenLabs Voice Changer v2",
-      "url": "https://www.producthunt.com/products/elevenlabs",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "ProductHunt",
-      "ts": 1797717970,
+      "ts": 1797807781,
       "score": 200,
-      "summary": "Swap your voice but keep your emotion and timing Discussion | Link"
+      "summary": "The coding agent that switches models mid-task Discussion | Link"
     },
     {
       "title": "Once UI 3.x",
       "url": "https://www.producthunt.com/products/once-ui-for-figma",
       "source": "ProductHunt",
-      "ts": 1797726045,
+      "ts": 1797807820,
       "score": 200,
       "summary": "The design system your AI agent writes, checks and runs Discussion | Link"
     },
     {
-      "title": "Cubicles",
-      "url": "https://www.producthunt.com/products/cubicles-lol",
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
       "source": "ProductHunt",
-      "ts": 1797701080,
+      "ts": 1797768600,
       "score": 200,
-      "summary": "A world for builders to showcase, explore, and connect Discussion | Link"
+      "summary": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link"
     },
     {
-      "title": "Vaultite",
-      "url": "https://www.producthunt.com/products/vaultite",
+      "title": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
       "source": "ProductHunt",
-      "ts": 1797712267,
+      "ts": 1797765073,
       "score": 200,
-      "summary": "An knowledge base that you and all your AIs write together Discussion | Link"
+      "summary": "4 MB offline Mac voice input for Vibe Coding Discussion | Link"
     },
     {
-      "title": "Agentcall",
-      "url": "https://www.producthunt.com/products/agentcall-3",
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
       "source": "ProductHunt",
-      "ts": 1797723600,
+      "ts": 1797796358,
       "score": 200,
-      "summary": "Your AI agents join meetings and speak 90+ languages Discussion | Link"
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link"
     },
     {
-      "title": "Wandeo",
-      "url": "https://www.producthunt.com/products/wandeo",
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
       "source": "ProductHunt",
-      "ts": 1797721505,
+      "ts": 1797813441,
       "score": 200,
-      "summary": "Your end-to-end AI director for product videos Discussion | Link"
+      "summary": "Meta's real-time voice model with 200+ preset voices Discussion | Link"
     },
     {
-      "title": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
       "source": "ProductHunt",
-      "ts": 1797722574,
+      "ts": 1797813435,
       "score": 200,
-      "summary": "Open source AI code review with your own AI subscription Discussion | Link"
+      "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link"
     },
     {
-      "title": "Aura",
-      "url": "https://www.producthunt.com/products/aura-50",
+      "title": "ElevenLabs Voice Changer v2",
+      "url": "https://www.producthunt.com/products/elevenlabs",
       "source": "ProductHunt",
-      "ts": 1797708298,
+      "ts": 1797796358,
       "score": 200,
-      "summary": "Pendant that remembers your deliverables and gets them done Discussion | Link"
+      "summary": "Swap your voice but keep your emotion and timing Discussion | Link"
     },
     {
-      "title": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
       "source": "ProductHunt",
-      "ts": 1797721167,
+      "ts": 1797813436,
       "score": 200,
-      "summary": "Talk on facetime with an AI that can see your screen Discussion | Link"
+      "summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link"
     },
     {
-      "title": "Drift: One Life",
-      "url": "https://www.producthunt.com/products/drift-one-life",
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
       "source": "ProductHunt",
-      "ts": 1797708224,
+      "ts": 1797813439,
       "score": 200,
-      "summary": "Play a whole life from inside the human body Discussion | Link"
+      "summary": "Each GTM task as an AI tool Discussion | Link"
     },
     {
-      "title": "Ichi Go",
-      "url": "https://www.producthunt.com/products/ichi-go",
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
       "source": "ProductHunt",
-      "ts": 1797708271,
+      "ts": 1797813433,
       "score": 200,
-      "summary": "From a prompt to a 3D house and permit plans Discussion | Link"
+      "summary": "A free status page for your site in seconds Discussion | Link"
     },
     {
-      "title": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "title": "Clipwing",
+      "url": "https://www.producthunt.com/products/clipwing",
       "source": "ProductHunt",
-      "ts": 1797659383,
+      "ts": 1797728292,
       "score": 200,
-      "summary": "Make a song with AI and edit it track by track Discussion | Link"
-    },
-    {
-      "title": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
-      "source": "ProductHunt",
-      "ts": 1797695340,
-      "score": 200,
-      "summary": "Your second set of eyes at every garage sale. Discussion | Link"
-    },
-    {
-      "title": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
-      "source": "ProductHunt",
-      "ts": 1797721745,
-      "score": 200,
-      "summary": "Your always-on software factory. You approve what ships. Discussion | Link"
-    },
-    {
-      "title": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
-      "source": "ProductHunt",
-      "ts": 1797724968,
-      "score": 200,
-      "summary": "Bring AI to every text field for context aware output Discussion | Link"
-    },
-    {
-      "title": "FeatureTape",
-      "url": "https://www.producthunt.com/products/featuretape",
-      "source": "ProductHunt",
-      "ts": 1797711326,
-      "score": 200,
-      "summary": "Automate your products videos with prompts E2E! Discussion | Link"
-    },
-    {
-      "title": "stepinside",
-      "url": "https://www.producthunt.com/products/stepinside",
-      "source": "ProductHunt",
-      "ts": 1797712275,
-      "score": 200,
-      "summary": "Turn a real estate listing into a walkable 3D home tour Discussion | Link"
-    },
-    {
-      "title": "Snap by Brila",
-      "url": "https://www.producthunt.com/products/snap-by-brila",
-      "source": "ProductHunt",
-      "ts": 1797723520,
-      "score": 200,
-      "summary": "Build a website from a single video of your business Discussion | Link"
-    },
-    {
-      "title": "StackBlaze",
-      "url": "https://www.producthunt.com/products/stackblaze",
-      "source": "ProductHunt",
-      "ts": 1797713194,
-      "score": 200,
-      "summary": "Take AI-generated apps from prototype to production Discussion | Link"
-    },
-    {
-      "title": "Revternal",
-      "url": "https://www.producthunt.com/products/revternal",
-      "source": "ProductHunt",
-      "ts": 1797717005,
-      "score": 200,
-      "summary": "Turn your product demo into a list of potential customers Discussion | Link"
-    },
-    {
-      "title": "Swytchcode Agent Policies",
-      "url": "https://www.producthunt.com/products/swytchcode",
-      "source": "ProductHunt",
-      "ts": 1797712256,
-      "score": 200,
-      "summary": "Control how AI agents access and execute APIs Discussion | Link"
-    },
-    {
-      "title": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "source": "ProductHunt",
-      "ts": 1797708270,
-      "score": 200,
-      "summary": "Turn a song into sheet music for every instrument Discussion | Link"
-    },
-    {
-      "title": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
-      "source": "ProductHunt",
-      "ts": 1797712257,
-      "score": 200,
-      "summary": "Source control for parallel AI coding agents Discussion | Link"
-    },
-    {
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "ProductHunt",
-      "ts": 1797708000,
-      "score": 200,
-      "summary": "Stop free trial abuse without asking users for a card Discussion | Link"
-    },
-    {
-      "title": "Proto-Mind",
-      "url": "https://www.producthunt.com/products/proto-mind",
-      "source": "ProductHunt",
-      "ts": 1797695624,
-      "score": 200,
-      "summary": "Turn a screen recording into a prototype you can try in chat Discussion | Link"
-    },
-    {
-      "title": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
-      "source": "ProductHunt",
-      "ts": 1797712739,
-      "score": 200,
-      "summary": "Get a ton of content scheduled, from one AI interview Discussion | Link"
-    },
-    {
-      "title": "Fredrin",
-      "url": "https://www.producthunt.com/products/fredrin",
-      "source": "ProductHunt",
-      "ts": 1797712275,
-      "score": 200,
-      "summary": "The Multiplayer Software Factory Discussion | Link"
-    },
-    {
-      "title": "Habit Spatial",
-      "url": "https://www.producthunt.com/products/rtrvr-ai",
-      "source": "ProductHunt",
-      "ts": 1797713284,
-      "score": 200,
-      "summary": "RL environments that train AI on 3D CAD and real physics Discussion | Link"
-    },
-    {
-      "title": "Radiq",
-      "url": "https://www.producthunt.com/products/radiq",
-      "source": "ProductHunt",
-      "ts": 1797709292,
-      "score": 200,
-      "summary": "Radiq spots the work you repeat and builds the automation Discussion | Link"
-    },
-    {
-      "title": "Hebbian RUA",
-      "url": "https://www.producthunt.com/products/hebbian-rua",
-      "source": "ProductHunt",
-      "ts": 1797708097,
-      "score": 200,
-      "summary": "The fastest, simplest way to control robots with AI Discussion | Link"
-    },
-    {
-      "title": "NanoCorp",
-      "url": "https://www.producthunt.com/products/nanocorp",
-      "source": "ProductHunt",
-      "ts": 1797663440,
-      "score": 200,
-      "summary": "AI agents that build, launch and run your online business Discussion | Link"
-    },
-    {
-      "title": "Dex Orchestration",
-      "url": "https://www.producthunt.com/products/dex-by-exmergo",
-      "source": "ProductHunt",
-      "ts": 1797723520,
-      "score": 200,
-      "summary": "Ship analytics to production, at the speed of agents Discussion | Link"
-    },
-    {
-      "title": "TinySearch",
-      "url": "https://www.producthunt.com/products/tinysearch",
-      "source": "ProductHunt",
-      "ts": 1797667483,
-      "score": 200,
-      "summary": "Web search API built for agents Discussion | Link"
-    },
-    {
-      "title": "Nabbra",
-      "url": "https://www.producthunt.com/products/nabbra",
-      "source": "ProductHunt",
-      "ts": 1797606972,
-      "score": 200,
-      "summary": "Clearer speech for people with hearing loss, on your phone Discussion | Link"
-    },
-    {
-      "title": "Gesit",
-      "url": "https://www.producthunt.com/products/gesit",
-      "source": "ProductHunt",
-      "ts": 1797656616,
-      "score": 200,
-      "summary": "Hands, eyes and ears for any AI app, and for accessibility Discussion | Link"
+      "summary": "Turn your startup content into videos Discussion | Link"
     },
     {
       "title": "tinytoken",
@@ -564,131 +460,187 @@
       "summary": "Track AI agent usage & resume chats from your Mac menu bar Discussion | Link"
     },
     {
+      "title": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "source": "ProductHunt",
+      "ts": 1797814262,
+      "score": 200,
+      "summary": "Your AI agents join meetings and speak 90+ languages Discussion | Link"
+    },
+    {
+      "title": "Proto-Mind",
+      "url": "https://www.producthunt.com/products/proto-mind",
+      "source": "ProductHunt",
+      "ts": 1797695624,
+      "score": 200,
+      "summary": "Turn a screen recording into a prototype you can try in chat Discussion | Link"
+    },
+    {
+      "title": "ulpaso",
+      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "source": "ProductHunt",
+      "ts": 1797729226,
+      "score": 200,
+      "summary": "Make a song with AI and edit it track by track Discussion | Link"
+    },
+    {
+      "title": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
+      "source": "ProductHunt",
+      "ts": 1797812902,
+      "score": 200,
+      "summary": "Talk on facetime with an AI that can see your screen Discussion | Link"
+    },
+    {
+      "title": "Spitball",
+      "url": "https://www.producthunt.com/products/spitball",
+      "source": "ProductHunt",
+      "ts": 1797744874,
+      "score": 200,
+      "summary": "Turn team brainstorms into working prototypes Discussion | Link"
+    },
+    {
+      "title": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "source": "ProductHunt",
+      "ts": 1797802125,
+      "score": 200,
+      "summary": "Your second set of eyes at every garage sale. Discussion | Link"
+    },
+    {
+      "title": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "source": "ProductHunt",
+      "ts": 1797712257,
+      "score": 200,
+      "summary": "Source control for parallel AI coding agents Discussion | Link"
+    },
+    {
       "title": "Infinomni",
       "url": "https://www.producthunt.com/products/infinomni",
       "source": "ProductHunt",
-      "ts": 1797708203,
+      "ts": 1797742048,
       "score": 200,
       "summary": "Easily create and edit realistic 3D simulation environments Discussion | Link"
     },
     {
-      "title": "Space World ’96",
-      "url": "https://www.producthunt.com/products/space-world-96",
+      "title": "Ichi Go",
+      "url": "https://www.producthunt.com/products/ichi-go",
       "source": "ProductHunt",
-      "ts": 1797656603,
+      "ts": 1797708271,
       "score": 200,
-      "summary": "Immersive re-creation of the Nintendo Space World 1996 expo Discussion | Link"
+      "summary": "From a prompt to a 3D house and permit plans Discussion | Link"
     },
     {
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 180,
-      "summary": ""
+      "title": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
+      "source": "ProductHunt",
+      "ts": 1797803551,
+      "score": 200,
+      "summary": "Turn a song into sheet music for every instrument Discussion | Link"
     },
     {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 168,
-      "summary": ""
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "ProductHunt",
+      "ts": 1797782990,
+      "score": 200,
+      "summary": "Stop free trial abuse without asking users for a card Discussion | Link"
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 156,
-      "summary": ""
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "source": "ProductHunt",
+      "ts": 1797814143,
+      "score": 200,
+      "summary": "Bring AI to every text field for context aware output Discussion | Link"
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
+      "source": "ProductHunt",
+      "ts": 1797805370,
+      "score": 200,
+      "summary": "Turn your product demo into a list of potential customers Discussion | Link"
+    },
+    {
+      "title": "Purrsuit",
+      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "source": "ProductHunt",
+      "ts": 1797758715,
+      "score": 200,
+      "summary": "A cozy 3D cat-petting game you can play with friends Discussion | Link"
+    },
+    {
+      "title": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "source": "ProductHunt",
+      "ts": 1797802575,
+      "score": 200,
+      "summary": "Your always-on software factory. You approve what ships. Discussion | Link"
+    },
+    {
+      "title": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "source": "ProductHunt",
+      "ts": 1797708097,
+      "score": 200,
+      "summary": "The fastest, simplest way to control robots with AI Discussion | Link"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "source": "HN",
-      "ts": 1797726262,
+      "ts": 1797814408,
       "score": 138,
       "summary": ""
     },
     {
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 124,
+      "ts": 1797814408,
+      "score": 115,
       "summary": ""
     },
     {
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 108,
+      "ts": 1797814408,
+      "score": 105,
       "summary": ""
     },
     {
-      "title": "Lisperati 1000 DIY handheld computer (2021)",
-      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 108,
+      "ts": 1797814408,
+      "score": 81,
       "summary": ""
     },
     {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 97,
-      "summary": ""
-    },
-    {
-      "title": "Low Tech Webring Directory (2025)",
-      "url": "https://emreed.net/LowTech_Directory",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 86,
-      "summary": ""
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "HN",
-      "ts": 1797726262,
+      "ts": 1797814408,
       "score": 63,
       "summary": ""
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 56,
+      "ts": 1797814408,
+      "score": 61,
       "summary": ""
     },
     {
-      "title": "Digital Watercolors Postcards",
-      "url": "https://postcards.olup.me/windward-point",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
       "source": "HN",
-      "ts": 1797726262,
-      "score": 55,
-      "summary": ""
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 51,
-      "summary": ""
-    },
-    {
-      "title": "Precision Clock XL",
-      "url": "https://mitxela.com/projects/precision_clock_xl",
-      "source": "HN",
-      "ts": 1797726262,
-      "score": 42,
+      "ts": 1797814408,
+      "score": 47,
       "summary": ""
     }
   ]
